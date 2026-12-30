@@ -4,6 +4,12 @@ Rangamati Science and Technology University, Bangladesh
 
 I build desktop, web and Android software, and I research search algorithms. My projects include plant science tools, 3D visualization, warehouse systems and public service design.
 
+## Firsthand
+
+<a href="https://github.com/ammarbinislamfahim/firsthand"><img src="https://raw.githubusercontent.com/ammarbinislamfahim/firsthand/v1.0.0/docs/images/before-after.webp" alt="A leaf measuring app before and after a redesign with Firsthand"></a>
+
+**[Firsthand](https://github.com/ammarbinislamfahim/firsthand)** is a skill that teaches an AI agent to design interfaces, then makes it use what it built on a phone and a computer and fix what breaks. It works with Claude Code, and its installer covers other AI tools.
+
 ## Selected work
 
 <table>
